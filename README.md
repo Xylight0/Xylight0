@@ -1,8 +1,21 @@
 <h1 align="center">Hi there, I'm Nico 👋</h1>
+
 <p align="center">
- </br>
-  <a href="https://github.com/Xylight0">
-    <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&duration=3000&color=296DF7&center=true&width=600&lines=Think+it.;Build+it.;Ship+it." alt="Typing SVG" /></a>
+  <a href="https://nicolasgrepp.dev">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&duration=3000&color=296DF7&center=true&vCenter=true&width=600&lines=Think+it.;Build+it.;Ship+it." alt="Think it. Build it. Ship it." />
+  </a>
+</p>
+
+<p align="center">
+  Full-Stack Developer from Karlsruhe · Building <a href="https://mindnet.space">mindnet</a>
+</p>
+
+<p align="center">
+  <a href="https://nicolasgrepp.dev">
+    <img src="https://img.shields.io/badge/Portfolio-nicolasgrepp.dev-296DF7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/nicolas-grepp">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
 </p>
 
